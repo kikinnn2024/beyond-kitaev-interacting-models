@@ -2,7 +2,8 @@
 
 **Authors:** Yuanji Ma and Binglin Liu  
 **Corresponding author:** Yuanji Ma  
-**Affiliation:** State Key Laboratory of Precision Spectroscopy, East China Normal University, Shanghai 200241, China
+**Affiliation:** State Key Laboratory of Precision Spectroscopy, East China Normal University, Shanghai 200241, China  
+**Zenodo Preprint DOI:** [`10.5281/zenodo.25570851`](https://doi.org/10.5281/zenodo.25570851)
 
 This repository hosts the complete preprint (35-page PDF, self-contained LaTeX source, and arXiv AutoTeX submission archive), the deterministic Python exact-diagonalization / Bethe-ansatz / Lanczos verification suite, and the complete, standalone, axiom-free **Lean 4 (`v4.16.0`)** formal verification library (`Init`-only, **zero Mathlib dependency**, **zero `sorry`**, **zero `native_decide`**).
 
@@ -29,7 +30,7 @@ We break the free-fermion barrier of Kitaev-type static $`\mathbb{Z}_2`$ lattice
 1. **Family I — Gauge-Covariant Exact Richardson–Kitaev Interacting Superconducting Spin-Orbital Liquids ($`H_{\mathrm{RK}}^{(2m,G)}`$)**:
    - Defined on any $`2m`$-edge-colorable graph $`G`$ in arbitrary dimension (2D square/honeycomb, 3D octahedron/diamond/cubic, non-planar Vizing class-2 Petersen graphs, 4D hypercubes $`Q_4`$, hyperbolic lattices).
    - Time-reversal-conjugate spin-orbital hopping $`h_\downarrow(\hat{u}) = -h_\uparrow(\hat{u}) = h_\uparrow^*(\hat{u})`$ renders the collective singlet pairing operator $`\sum_i \Delta_i^\dagger`$ unitarily invariant across all static $`\mathbb{Z}_2`$ flux sectors $`W = \{W_p\}`$, yielding exact arbitrary-$`N_p`$ nonlinear Richardson Bethe eigenstates and commuting Cambiaggio–Rivas–Saraceno / Gaudin integrals $`\{R_k\}`$ under arbitrarily strong four-fermion pairing $`g`$ and Zeeman field $`h_z`$.
-   - Exact global fermion-parity locking, zero-unpaired topological odd-sector blocking (with re-entrant Zeeman flux switching), universal girth-governed BCS–BEC vison softening $`\Delta E_{\mathrm{vison}}(g) \propto \Delta\operatorname{Tr}[h_\uparrow^{\ell_{\mathrm{even}}}]/g^{\ell_{\mathrm{even}}-1}`$, and the **exact closed-form BEC amplitude**
+   - Exact global fermion-parity locking, zero-unpaired topological odd-sector blocking (with re-entrant Zeeman flux switching), universal girth-governed BCS–BEC vison softening $`\Delta E_{\mathrm{vison}}(g) \propto \Delta\mathrm{Tr}[h_\uparrow^{\ell_{\mathrm{even}}}]/g^{\ell_{\mathrm{even}}-1}`$, and the **exact closed-form BEC amplitude**
      ```math
      \mathcal{C}_4(N, N_p) = \frac{16\, N_p(N - N_p)\bigl[(5N - 6)N_p(N - N_p) - N^2(N - 1)\bigr]}{N^4 (N - 1)^2 (N - 2)(N - 3)}.
      ```
@@ -87,6 +88,23 @@ python -B scripts/verify_original_beyond_kitaev.py
 python -B scripts/stress_test_edge_cases.py
 python -B scripts/beyond_kitaev_factory.py
 python -B scripts/verify_evolved_beyond_kitaev.py
+```
+
+---
+
+## Citation (BibTeX)
+
+```bibtex
+@misc{MaLiu2026BeyondKitaev,
+  author       = {Ma, Yuanji and Liu, Binglin},
+  title        = {Beyond Kitaev's Free-Fermion Paradigm: Three Infinite Families of Exactly Solvable Interacting Gauge Liquids and Zero-Disorder Code--Chord Models},
+  year         = {2026},
+  month        = dec,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25570851},
+  url          = {https://doi.org/10.5281/zenodo.25570851},
+  note         = {Preprint with standalone Lean 4 (v4.16.0, Init-only, zero sorry) formal verification and Python exact-diagonalization suite; GitHub: https://github.com/kikinnn2024/beyond-kitaev-interacting-models}
+}
 ```
 
 ---
